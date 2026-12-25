@@ -3,18 +3,25 @@
     flex-direction: row;
     /* background-color: aqua; */
     text-align: center;
+    position: relative;
   
 
 
 }
 
-.conteiner {
+.container {
     background-color: bisque;
     width:50%;
     height: 100vh;
     border-radius: 15px 0px 0px 15px;
     
-} 
+}
+
+.container > img {
+    max-block-size: 50%;
+    position:absolute;
+    border-radius: 25px;
+}
 
 .right {
     background-color: rgb(201, 107, 107);
