@@ -21,12 +21,28 @@
     max-block-size: 50%;
     position:absolute;
     border-radius: 25px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
 }
 
 .right {
-    background-color: rgb(201, 107, 107);
+    display: flex;
+    flex-direction: column;
+    /* background-color: rgb(201, 107, 107); */
     width: 50%;
-    height: 50vh;
+    height: 100vh;
     border-radius: 0px 15px 15px 0px;
 
+}
+
+#up {
+    height:50%;
+    background-color: rgb(142, 247, 247);
+}
+
+#down {
+    height:50%;
+    background-color: aquamarine;
 }
