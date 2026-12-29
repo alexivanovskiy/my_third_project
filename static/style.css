@@ -10,11 +10,10 @@
 }
 
 .container {
-    background-color: bisque;
     width:50%;
     height: 100vh;
     border-radius: 15px 0px 0px 15px;
-    
+    background: linear-gradient(to right, antiquewhite, aquamarine);
 }
 
 .container > img {
@@ -39,10 +38,11 @@
 
 #up {
     height: 50%;
-    background-color: rgb(142, 247, 247);
+    background: linear-gradient(to bottom, aquamarine, rgb(255, 122, 166));
 }
 
 #down {
     height: 50%;
-    background-color: aquamarine;
+    background: linear-gradient(to left, rgb(255, 122, 166), antiquewhite);
 }
+
